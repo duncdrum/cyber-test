@@ -1,0 +1,14 @@
+src.md
+  h_ff0005bef58c9d 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "14a506fdabd7d4f5bd93cc8deda3a49a2d229115",
+  "prompts": {},
+  "humans": {
+    "h_ff0005bef58c9d": {
+      "author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
