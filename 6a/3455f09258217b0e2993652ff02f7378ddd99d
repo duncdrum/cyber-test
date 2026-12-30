@@ -1,0 +1,16 @@
+.gitignore
+  h_ff0005bef58c9d 19-20
+src.md
+  h_ff0005bef58c9d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a3455f09258217b0e2993652ff02f7378ddd99d",
+  "prompts": {},
+  "humans": {
+    "h_ff0005bef58c9d": {
+      "author": "duncdrum <d.paterson@me.com>"
+    }
+  }
+}
